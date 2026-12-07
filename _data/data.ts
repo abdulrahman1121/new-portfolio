@@ -341,6 +341,6 @@ export const artifacts = [
     github: "https://github.com/abdulrahman1121/care-for-all/",
     logs: "https://github.com/abdulrahman1121/care-for-all/blob/main/LOG.md",
     reflection:
-      "How we picked the features: I started from who it's for. I know people who run childcare and saw them logging by hand, so childcare comes first and senior care and disability support come later. For the main features we looked at competitors (brightwheel and Papa) and picked three that help busy staff whose hands are full: check-in on a shared tablet that works without Wi-Fi, logging by voice, and alerts when someone's naps, meals or attendance change, worded as observations and never as diagnoses. The alerts need logged data first, so they come last.",
+      "This stretch took CareForAll from a website into a working system. I added a backend that keeps each organization's information private, then built child profiles, one-tap check-in for staff on a shared tablet, and voice logging, so busy caregivers can record a note hands-free and have it organized for them. The biggest lesson was that every new piece brings a responsibility to protect people's data. I tested those protections by trying to break them, which taught me that a test only counts if it can fail. I also learned to plan for things going wrong, like a weak connection at drop-off, so the app tells people what happened instead of silently losing a record. I made the key decisions myself, weighing the tradeoffs, and I understand why each piece exists, not just that it works.",
   },
 ];
