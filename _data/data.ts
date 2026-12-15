@@ -342,6 +342,6 @@ export const artifacts = [
     github: "https://github.com/abdulrahman1121/care-for-all/",
     logs: "https://github.com/abdulrahman1121/care-for-all/blob/main/LOG.md",
     reflection:
-      "This stretch took CareForAll from a website into a working system. I added a backend that keeps each organization's information private, then built child profiles, one-tap check-in for staff on a shared tablet, and voice logging, so busy caregivers can record a note hands-free and have it organized for them. The biggest lesson was that every new piece brings a responsibility to protect people's data. I tested those protections by trying to break them, which taught me that a test only counts if it can fail. I also learned to plan for things going wrong, like a weak connection at drop-off, so the app tells people what happened instead of silently losing a record. I made the key decisions myself, weighing the tradeoffs, and I understand why each piece exists, not just that it works.",
+      "Over this stretch we turned CareForAll from a sign-up and profiles app into the full MVP loop: tablets pair and check children in offline, staff log notes by typing or dictating, a Java backend turns notes into proposed entries, and a Patterns screen flags changes in a child's routine. So it's a solid, well-tested MVP in code.",
   },
 ];
