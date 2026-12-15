@@ -308,11 +308,12 @@ export const artifacts = [
   {
     name: "Artifact 2",
     slug: "artifact-2",
-    show: "One-line summary of this artifact",
-    link: "",
-    github: "",
-    logs: "",
-    reflection: "",
+    show: "What is airing, what just finished and what is coming soon in anime this year",
+    link: "https://animeverse-z3du.onrender.com/",
+    github: "https://github.com/abdulrahman1121/AnimeVerse",
+    logs: "https://github.com/abdulrahman1121/AnimeVerse/blob/main/LOG.md",
+    reflection:
+      "I watch anime occasionally and my peak was back during covid, 2020 to 2022, so I thought a place to see what's airing, what just finished and what's coming soon would be handy. This is only the first version, and I'll pick up a v2 later.",
   },
   {
     name: "Artifact 3",
