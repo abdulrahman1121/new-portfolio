@@ -1,5 +1,7 @@
 import React from "react";
-import { artifacts } from "../../../../_data/data";
+import { artifacts, extraArtifacts } from "../../../../_data/data";
+
+const allArtifacts = [...artifacts, ...extraArtifacts];
 import { notFound } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { ExternalLink, ScrollText } from "lucide-react";
@@ -7,7 +9,7 @@ import { FiGithub } from "react-icons/fi";
 import Link from "next/link";
 
 export async function generateStaticParams() {
-  return artifacts.map((artifact) => ({
+  return allArtifacts.map((artifact) => ({
     slug: artifact.slug,
   }));
 }
@@ -18,7 +20,7 @@ const ArtifactPage = async ({
   params: Promise<{ slug: string }>;
 }) => {
   const { slug } = await params;
-  const artifact = artifacts.find((a) => a.slug === slug);
+  const artifact = allArtifacts.find((a) => a.slug === slug);
 
   if (!artifact) return notFound();
 

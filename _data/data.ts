@@ -345,3 +345,18 @@ export const artifacts = [
       "Over this stretch we turned CareForAll from a sign-up and profiles app into the full MVP loop: tablets pair and check children in offline, staff log notes by typing or dictating, a Java backend turns notes into proposed entries, and a Patterns screen flags changes in a child's routine. So it's a solid, well-tested MVP in code.",
   },
 ];
+
+// Extra artifacts: bonus projects shown under "Extra artifacts" in the Artifacts
+// section. Same fields as `artifacts`; their pages live at /artifact/<slug>.
+export const extraArtifacts = [
+  {
+    name: "Vitals",
+    slug: "extra-1",
+    show: "A free science game for high school students who want to become doctors",
+    link: "https://doctor-vitals-ghy3.vercel.app/",
+    github: "https://github.com/abdulrahman1121/doctor-vitals",
+    logs: "https://github.com/abdulrahman1121/doctor-vitals/blob/main/LOG.md",
+    reflection:
+      "Vitals is a free science game for high school students who want to become doctors. They play short levels in chemistry, biology and physics, each with a medical angle, like why blood pH matters or how X-rays work. Every answer comes with an explanation, and players earn XP, stars, streaks and badges as they climb from \"Pre-med Rookie\" to \"Attending\". It needs no accounts and no backend, because progress is saved in the player's own browser.",
+  },
+];

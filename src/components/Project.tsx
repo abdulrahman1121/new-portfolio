@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { artifacts, projects } from "../../_data/data";
+import { artifacts, extraArtifacts, projects } from "../../_data/data";
 import Image from "next/image";
 import { Button } from "./ui/button";
 import { ArrowRightIcon } from "lucide-react";
@@ -60,6 +60,27 @@ const Project = () => {
           <h2 className="font-grotesk text-3xl font-semibold">Artifacts</h2>
           <div className="mt-6 border-t border-gray-200">
             {artifacts.map((artifact) => (
+              <Link
+                key={artifact.slug}
+                href={`/artifact/${artifact.slug}`}
+                className="group flex items-center justify-between gap-4 border-b border-gray-200 py-4"
+              >
+                <span className="font-grotesk text-lg font-semibold">
+                  {artifact.name}
+                </span>
+                <span className="hidden flex-1 text-sm font-light text-gray-500 sm:block">
+                  {artifact.show}
+                </span>
+                <ArrowRightIcon className="size-5 shrink-0 transition-transform group-hover:translate-x-1" />
+              </Link>
+            ))}
+          </div>
+
+          <h3 className="mt-12 font-grotesk text-2xl font-semibold">
+            Extra artifacts
+          </h3>
+          <div className="mt-6 border-t border-gray-200">
+            {extraArtifacts.map((artifact) => (
               <Link
                 key={artifact.slug}
                 href={`/artifact/${artifact.slug}`}
