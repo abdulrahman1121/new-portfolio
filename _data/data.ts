@@ -323,13 +323,14 @@ export const artifacts = [
   {
     name: "Artifact 3",
     slug: "artifact-3",
-    show: "One-line summary of this artifact",
-    link: "",
-    github: "",
-    logs: "",
+    show: "An MCP server that lets AI check SuperDriver lessons against the official WA Driver Guide",
+    link: "https://github.com/abdulrahman1121/super-driver/tree/main/mcp-server",
+    github: "https://github.com/abdulrahman1121/super-driver",
+    logs: "https://github.com/abdulrahman1121/super-driver/blob/main/LOG.md",
     demo: "",
     script: "",
-    reflection: "",
+    reflection:
+      "For this artifact I built an MCP server that lets Claude check SuperDriver's lessons against the official Washington Driver Guide, one section or question at a time. The model does the judging, but the code never trusts it: every quote the model offers as proof is checked against the guide, and a review with a made-up quote, the wrong shape or out-of-date content is rejected before anything is saved. A person still approves and publishes, so the AI speeds up the checking without getting the last word.",
   },
   {
     name: "Artifact 4",
