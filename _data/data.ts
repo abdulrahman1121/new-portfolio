@@ -294,6 +294,7 @@ export const projects = [
 
 // Artifacts: fill in `name`, `show`, `link`, `github`, `logs` and `reflection`.
 // Leave `link`, `github`, `logs` or `reflection` empty ("") and the page shows a placeholder.
+// `demo` (video) and `script` (file in the repo) are optional: empty hides their button.
 export const artifacts = [
   {
     name: "Personal Portfolio",
@@ -302,6 +303,8 @@ export const artifacts = [
     link: "https://abdulrahmanelmi.com",
     github: "",
     logs: "",
+    demo: "",
+    script: "",
     reflection:
       "I already had this portfolio built, so for this artifact I added polish work: company logos in the experience section, new fonts, and consistent spacing between my sections.",
   },
@@ -312,6 +315,8 @@ export const artifacts = [
     link: "https://animeverse-z3du.onrender.com/",
     github: "https://github.com/abdulrahman1121/AnimeVerse",
     logs: "https://github.com/abdulrahman1121/AnimeVerse/blob/main/LOG.md",
+    demo: "",
+    script: "",
     reflection:
       "I watch anime occasionally and my peak was back during covid, 2020 to 2022, so I thought a place to see what's airing, what just finished and what's coming soon would be handy. This is only the first version, and I'll pick up a v2 later.",
   },
@@ -322,6 +327,8 @@ export const artifacts = [
     link: "",
     github: "",
     logs: "",
+    demo: "",
+    script: "",
     reflection: "",
   },
   {
@@ -331,6 +338,8 @@ export const artifacts = [
     link: "https://super-driver-seven.vercel.app/",
     github: "https://github.com/abdulrahman1121/super-driver",
     logs: "https://github.com/abdulrahman1121/super-driver/blob/main/LOG.md",
+    demo: "",
+    script: "",
     reflection:
       "This is only the first ever version, currently users can learn 13 different lessons and quickly check their understanding, with the answer order randomized every time a lesson is visited. The plan is to add much more lessons, a mock of the actual driving test, and more interactive puzzles to make this really stick. Growing up, I learned about driving and passed the permit test the boring way and the knowledge barely stayed with me, mainly because I didn't go to an actual school/program for it. I want to change that with this platform.",
   },
@@ -341,6 +350,8 @@ export const artifacts = [
     link: "https://frontend-pink-eight-29.vercel.app/",
     github: "https://github.com/abdulrahman1121/care-for-all/",
     logs: "https://github.com/abdulrahman1121/care-for-all/blob/main/LOG.md",
+    demo: "/video/careforall-demo.mp4",
+    script: "https://github.com/abdulrahman1121/care-for-all/blob/main/demo/DEMO_SCRIPT.md",
     reflection:
       "Over this stretch we turned CareForAll from a sign-up and profiles app into the full MVP loop: tablets pair and check children in offline, staff log notes by typing or dictating, a Java backend turns notes into proposed entries, and a Patterns screen flags changes in a child's routine. So it's a solid, well-tested MVP in code.",
   },
@@ -356,6 +367,8 @@ export const extraArtifacts = [
     link: "https://doctor-vitals-ghy3.vercel.app/",
     github: "https://github.com/abdulrahman1121/doctor-vitals",
     logs: "https://github.com/abdulrahman1121/doctor-vitals/blob/main/LOG.md",
+    demo: "",
+    script: "",
     reflection:
       "Vitals is a free science game for high school students who want to become doctors. They play short levels in chemistry, biology and physics, each with a medical angle, like why blood pH matters or how X-rays work. Every answer comes with an explanation, and players earn XP, stars, streaks and badges as they climb from \"Pre-med Rookie\" to \"Attending\". It needs no accounts and no backend, because progress is saved in the player's own browser.",
   },

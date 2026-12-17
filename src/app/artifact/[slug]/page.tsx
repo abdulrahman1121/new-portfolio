@@ -4,7 +4,7 @@ import { artifacts, extraArtifacts } from "../../../../_data/data";
 const allArtifacts = [...artifacts, ...extraArtifacts];
 import { notFound } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { ExternalLink, ScrollText } from "lucide-react";
+import { ExternalLink, FileText, PlayCircle, ScrollText } from "lucide-react";
 import { FiGithub } from "react-icons/fi";
 import Link from "next/link";
 
@@ -69,6 +69,22 @@ const ArtifactPage = async ({
             <span className="inline-block rounded-lg border border-dashed px-4 py-3 text-sm text-gray-500">
               Logs coming soon
             </span>
+          )}
+
+          {artifact.demo && (
+            <Link target="_blank" rel="noreferrer" href={artifact.demo}>
+              <Button variant="outline" className="!py-6 !cursor-pointer">
+                <PlayCircle /> DEMO
+              </Button>
+            </Link>
+          )}
+
+          {artifact.script && (
+            <Link target="_blank" rel="noreferrer" href={artifact.script}>
+              <Button variant="outline" className="!py-6 !cursor-pointer">
+                <FileText /> SCRIPT
+              </Button>
+            </Link>
           )}
         </div>
 
