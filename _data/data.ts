@@ -372,4 +372,14 @@ export const extraArtifacts = [
     reflection:
       "Vitals is a free science game for high school students who want to become doctors. They play short levels in chemistry, biology and physics, each with a medical angle, like why blood pH matters or how X-rays work. Every answer comes with an explanation, and players earn XP, stars, streaks and badges as they climb from \"Pre-med Rookie\" to \"Attending\". It needs no accounts and no backend, because progress is saved in the player's own browser.",
   },
+  {
+    name: "One for All",
+    slug: "extra-2",
+    show: "One place that brings my learning platforms together",
+    link: "https://abdulrahman1121.github.io/one-for-all/",
+    github: "https://github.com/abdulrahman1121/one-for-all",
+    logs: "https://github.com/abdulrahman1121/one-for-all/blob/main/LOG.md",
+    reflection:
+      "I've built few unique learning platforms for different audiences, so I thought why not bring them all together in one place. One for All is a simple hub that groups each site by what it teaches, like math, reading, driving and science. Clicking a site opens a card with a short description and a Visit button, and every card has its own link, so it can be shared."
+  },
 ];
